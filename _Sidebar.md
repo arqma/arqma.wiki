@@ -1,1 +1,0 @@
-[Daemon](https://github.com/arqma/arqma/wiki/Daemon)
