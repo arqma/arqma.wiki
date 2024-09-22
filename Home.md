@@ -1,4 +1,4 @@
-**Copyright 2018-2020 The ArQma Project**
+**Copyright 2018-2024 The ArQma Project**
 =========================================
 
 The ArQmA Project - Secured Digital Currency
