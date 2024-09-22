@@ -1,4 +1,4 @@
-Resources
+Links
 ---------
 
 -   [X](https://twitter.com/ArQmA_Network)
