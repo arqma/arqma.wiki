@@ -1,4 +1,4 @@
-**Copyright 2018-2024 The ArQma Project**
+**Copyright 2018-2020 The ArQma Project**
 =========================================
 
 The ArQmA Project - Secured Digital Currency
@@ -585,3 +585,211 @@ The sender increases the level of privacy, by requesting a higher ring size than
 Note on transaction fees, block size, and transaction throughput:
 
 When creating a block of transactions, if the sum of the transaction fees are greater than the block size penalty, miners are likely to increase the number of transactions combined in a block. This approach allows the ArQmA blockchain to self-adjust its processing speed as transaction traffic changes over time, while also creating a dynamic market for transaction fees.
+
+5 ArQmA Community
+-----------------
+
+5.1 Links
+---------
+
+5.1.1 Social/Community
+----------------------
+
+Website: <https://arqma.com/>
+
+BitcoinTalk ANN: <https://bitcointalk.org/index.php?topic=4474605.0>
+
+Youtube channel: <https://www.youtube.com/channel/UC24ZbH8J1SKpxmdakIJotoA>
+
+Discord invite: [https://chat.arqma.com](https://chat.arqma.com/)
+
+Github: <https://github.com/Arqma> (source, binaries, wallets, explorer, pool)
+
+IRC: To be determined
+
+Medium blog: <https://medium.com/@ArQmANetwork>
+
+Reddit: <https://www.reddit.com/r/arqma/>
+
+Telegram: [https://telegram.arqma.com](https://telegram.arqma.com/)
+
+Twitter: <https://twitter.com/ArQmA_Network>
+
+5.1.2 Block Explorers
+---------------------
+
+ArQmA block explorer: <https://blockexplorer.arqma.com/>
+
+ArQmA block explorer 2: <https://explorer.arqma.com/>
+
+5.2 Mining
+----------
+
+Any miner application that can mine RandomARQ algorithm, (also described as rx/arq by XMR-STAK miner as the "currency type") can mine ArQmA with pools or solo with a standalone node.
+
+5.2.1 Mining Applications
+-------------------------
+
+The most popular mining applications are xmr-stak and xmrig. For additional options, check with the community. There is a ArQmA mining standalone application based on a fork from Stellite GUI Miner. It is not required to use it, but does display and operate all the typical controls of xmr-stak,xmrig, and has status information from the API interface at ArQmA, and commonly helpful links to check into updates of ArQmA.
+
+The ArQmA GUI wallet application for desktops and tablets can mine on a local setting with the new function of the correct number of threads. It is technically possible to mine on mobile devices, but at an extreme usage of battery and low hash rate below even pre-AES capable desktop CPUs.
+
+The GUI wallet is available on Windows, Linux, Mac OS desktops, and soon the iPhone. There is also a pool status monitor available for Android. All of these tools are available on the main ArQmA download section at: <https://github.com/arqma/arqma-electron-wallet/releases>
+
+There is a generic java based web miner application out there that is not sponsored, supported, or supervised by ArQmA that also mines other types of Cryptonight coins also. It is inefficient and may have security concerns of stealing hash rate or identity information. It is not advised by the founders or support to use it.
+
+5.2.2 Mining Pools
+------------------
+
+There are several ArQmA mining pools operating. It is recommended to join a small to medium sized pool, to spread out the hash rate across the network as much as possible. Look on the community Links to current ArQmA mining pools: <https://miningpoolstats.stream/arqma>
+
+The main issue as with many coins, is that miners should spread the hashrate to prevent centralization of any pool more than 30-50% of the total. The instant returns on joining a large pool is possible, but diluted when you consider a miner's share of the total is less.
+
+Using probabilistic rotation , one could rotate through all the pools with mining and obtain the same overall luck and effort to obtain rewards and blocks for each pool. The longer you mine, the more average this becomes.
+
+5.3 Exchanges
+-------------
+
+Tradeogre : <https://tradeogre.com/>
+
+NonKYC: <https://nonkyc.io/market/ARQ_USDT>
+
+Visit the ArQmA website to find a current list of exchanges which trade ArQmA.
+
+5.4 Wallets
+-----------
+
+ArQmA Offline wallet generator, great for generating a mining address immediately: <https://generate.arqma.com/>
+
+ArQmA GUI is the official GUI wallet for the core ArQmA implementation. Supports Windows, Linux, Mac OS platforms: <https://github.com/arqma/arqma-electron-wallet/releases/>
+
+ArQmA Android Wallet is a light mobile wallet for Android which connects to a remote node of your choosing, and supports QR code scanning: <https://github.com/arqma/arqma-electron-wallet/releases>
+
+The ArQmA Command Line Interface wallet that comes with the ArQmA node daemon, wallet, RPC wallet, blockchain import/export tools:
+
+<https://github.com/arqma/arqma/releases>
+
+
+5.5 Development Team
+--------------------
+
+Lead developers: Michal vel M@lbit and ArqTras
+
+Contributing developers: SmajeNz0, Bob, Muscleman,
+
+Graphic Design : UNI_The_Great
+
+5.6 Current Work and Future Plans
+---------------------------------
+
+The ArQmA payment gateway for sending payments under ten seconds is nearing completion:
+
+A video demonstration here at: [ArQmA Payment Gateway](https://www.youtube.com/watch?v=rBPyQQFwt_w)
+
+5.6.1 Work In 2018-2014 Roadmap:
+--------------------------------
+
+Core Development:
+
+-   Implemented RingCT logic. This is an improvement to ring signatures which also obscures the amount of a transaction on the blockchain.
+
+-   Implemented the Bulletproofs improvement to RingCT. This will drastically reduce transaction sizes, making the blockchain more scalable.
+
+-   Reformatting and replacing code that allows more cross compiling to the platforms Android and iPhone.
+
+-   Automated night builds of code as updates and patches are applied.
+
+Community Work:
+
+-   Pay with ArQmA , payment gateways for popular eCommerce systems
+
+-   ArQmA API interface for transactions with eCommere integration.
+
+-   Various ArQmA How-To, WIKI
+
+-   Trello board with progress [Link](https://trello.com/b/QoMWmhFp/arqma)
+
+5.6.2 Future Plans
+------------------
+
+-   Community-funded marketing. Some marketing by founders.
+
+-   Additional exchange listings.
+
+-   Additional ArQmA integrated services.
+
+Road Map
+--------
+
+Quarter 3 2018
+
+-Development of the Application Program Interface (API), mobile wallets for Android and iPhone.
+
+-Development and testing of a payment gateway which will confirm transactions in 2-10 seconds conservatively. Realistically it will be on the lower end of that time span.
+
+-With great passion we give you all the opportunity to create the future expanse of ArQmA. All ideas are welcomed as we peruse the best possible block chain solution.
+
+Quarter 4 2018 -Release of mobile wallets for Android and iPhone finalized. Speed up synchronization and upload / download values increased for the 2p2 network. DNS SEC enforced on code using static builds from source. This disallows modified code to be ran on the main net, as each node checks each other's versions. A moderate form of anti tampering is included within the code for consistency checking.
+
+The blockchain database will be migrated from v2 to v3.
+
+Unlocked daemon mining threads for GUI integral to all the daemons also.
+
+WALLET
+
+All keys are stored, encrypted and locked, when needed are unlocked in memory (on-the-fly) and after use just wiped from memory.
+
+Password refresh need password each time.
+
+The fork will be announced when all the tests are passed and code locked in. This is a hard fork, meaning that all users will have to update to the latest version or you will not be able to connect, transfer, or solo mine. Pool operators will have to update for their miners to work. The exchanges will have the upgrade ready on that date.
+
+As always, we have a pool operators channel on discord for coordination in real time on that day. Also, tests will be done with exchanges before the execution of the fork.
+
+Quarter 1 2019
+
+-Marketing expansion along with team growth, we will also bring to you an online store and mobile app wallets.
+
+-Integration with banking systems to provide instant payment transactions with zero to minimal fees. The founders plan to form a LTD company if necessary to meet regulations and contract with them. Subject to legal changes that appear to be possible at this time since other coins have successfully done so already.
+
+Quarter 2 2019
+
+Media and promotional rewards to expand the name brand and social awareness of ArQmA.
+
+Quarter 3 2019 Website improvements along with upgrades to the network, security, and block chain.
+
+Quarter 4 2019
+
+To be determined by community and founders.
+
+Year 2024 Service Nodes ,dARQ Network
+
+
+5.7 Network design and redundancy.
+----------------------------------
+
+The ArQmA network is comprised of several layers of high speed 1Gbit networks, that utilize several different internet service providers to give redundant availability across the internet.
+
+There are several remote nodes in the US, EU, and Japan. DDOS and network attack protection by Cloudflare.
+
+The DNS records and DNS SEC keys are recorded and has four principle holders of passwords and access in case of a disaster.
+
+There is a disaster recovery plan. The ArQmA community of four developers have access to the coin network controls, passwords, and keys.
+
+5.8 Github repository report and sources of original code.
+----------------------------------------------------------
+
+Initial commit of Monero import and modifications. Most of which were done at the same time of the first Green diamond, see red for subtraction of code. This is not just copying and pasting code. It was security mods, name changes, comments, commits of hooks for cross compiling.
+
+Commits to Project by line count up to [Arqma "Devil's Randomness" v0.6.1 Release](https://github.com/arqma/arqma/releases/tag/v0.6.1) Further coding and additions ongoing. Also pull requests and updates from Monero and other coins as judiciously evaluated and tested before merged. 
+
+Public release branch: [https://github.com/arqma/](https://github.com/arqma)
+
+Original Sources:
+
+Monero base code: <https://github.com/monero-project/monero>
+
+Cryptonote base code: <https://github.com/topics/cryptonote>
+
+Open Alias code: <https://github.com/arqma/openalias.rs>
+
+DNS proxy code for Open Alias: <https://github.com/arqma/dnscrypt-proxy>
