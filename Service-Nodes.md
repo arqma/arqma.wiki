@@ -1,6 +1,5 @@
 SN Daemon commands
-
-------------------
+---------
 
 --service-node                        
   
