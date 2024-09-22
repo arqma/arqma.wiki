@@ -1,6 +1,8 @@
 Links
 ---------
-
+-   [General GitHub](https://github.com/arqma)
+-   [GUI Wallet](https://github.com/arqma/arqma-electron-wallet/releases)
+-   [Explorer](https://explorer.arqma.com)
 -   [X](https://twitter.com/ArQmA_Network)
 -   [Medium](https://medium.com/@ArQmANetwork)
 -   [Discord](https://chat.arqma.com/)
