@@ -41,6 +41,6 @@ Example:
 
 Minimum arqma daemon
  
-./arqmad --service-node --sn-ip xxx.xxx.xxx.xxx --ss-port 19996
+./arqmad --rpc-bind-ip xxx.xxx.xxx.xxx --rpc-bind-port 19994 --p2p-bind-port 19993 --service-node --sn-ip xxx.xxx.xxx.xxx --ss-port 19996
 
 
