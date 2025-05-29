@@ -123,7 +123,7 @@ This White paper represents, at the date of the latest update, the current state
 Vision
 ------
 
-Technology impacts our financial lives in new ways every day, and the pace of change is accelerating. In the first decade of the 21st century broadband internet became Widely available, giving rise to the concept of online marketing and commerce. By 2015, mobile phone usage increased to rival desktop usage for online shopping. Researchers have estimated that by 2021 there may be over 2 billion mobile banking users. In Some countries with unstable fiat currency situations, the people have considered going to crypto currency solutions for local banking.
+Technology impacts our financial lives in new ways every day, and the pace of change is accelerating. In the first decade of the 21st century broadband internet became Widely available, giving rise to the concept of online marketing and commerce. By 2015, mobile phone usage increased to rival desktop usage for online shopping. Researchers have estimated that by 2025 there may be over 2 billion mobile banking users. In Some countries with unstable fiat currency situations, the people have considered going to crypto currency solutions for local banking.
 
 Truly, we are realizing a more convenient reality with our personal finances.
 
@@ -156,9 +156,9 @@ The specs for the coin are:
 
 -   Block reward: ~20 smoothly varying
 
--   Block time: 240 seconds , changing to 120 seconds at V10 fork.
+-   Block time: 120 seconds
 
--   Difficulty: re-targets at every block
+-   Difficulty: Re-targets at every block
 
 -   Block confirmation: 18 blocks
 
@@ -172,9 +172,9 @@ The specs for the coin are:
 
 -   LWMA 2 Difficulty Algorithm securing network against 51%+ hash rate attacks and difficulty
 
--   Swings of an extreme nature.
+-   Swings of an extreme nature are minimized or eliminated.
 
--   Ticker: ARQ
+-   Ticker: $ARQ
 
 -   Emission rate planned on 30 years
 
@@ -194,9 +194,9 @@ For example, the double deposit bug, a variant of double spend, which affected e
 2.2 Lightweight
 ---------------
 
-ArQmA seeks to be mobileâ€"friendly by implementing, among other things, the following technical features:
+ArQmA seeks to be mobile friendly by implementing, among other things, the following technical features:
 
-A lightweight Proof of Work algorithm: Cryptonight-Pico aka Turtle.
+A lightweight Proof of Work algorithm: Random-ARQ
 
 -   Blockchain pruning
 
@@ -222,11 +222,11 @@ ArQmA Community donation wallet address: ar46iCiw5uB7SjnYhL5EJLP1LpqGkZbCcWhWgdb
 
 Viewkey: 4e5373dfd5ba67fa2988107a605bc960575c465bd07aba624915d3f660b73d62
 
-Premine will be burned in HardFork 13. Emission will back to about 6 MLN ARQ
+Premine was burned in HardFork 13. Emission was reduced to about 6 MLN ARQ after the burn occurred.
 
-The network is resistant to specialized hardware (ASICs), allowing more people to participate directly with their PC by mining or running a full node. Everyone is welcome to contribute to the ongoing effort. There are two primary chat servers, Discord and Telegram. A Reddit discussion forum, and a forum on Bitcointalk.org .
+The network is resistant to specialized hardware (ASICs), allowing more people to participate directly with their PC by mining or running a full node. Everyone is welcome to contribute to the ongoing effort. There are two primary chat servers, Discord and Telegram. A Reddit discussion forum, and a forum on Bitcointalk.org.
 
-NOTE: Many of the points referenced above are covered in more detail in section
+NOTE: Many of the points referenced above are covered in more detail in sections below.
 
 3 ArQmA Differentiation
 -----------------------
@@ -235,7 +235,7 @@ With the astounding amount of "alt coins" now available, it is worth noting how 
 
 The first thing to note is that within the alt coin universe, there are different classes of block chains and coins. There are smart contract block chains (i.e. Ethereum) which provide a mechanism to manage complex transactions such as business contracts and decentralized application ("dApp") hosting. There are also token coins (i.e. STEEM token) which supply a payment mechanism for use of a particular decentralized application or service.
 
-ArQmA is a currency coin, intended to provide an alternative to local fiat currencies. Therefore, this section will provide comparisons only to other wellâ€"known currency coins.
+ArQmA is a currency coin, intended to provide an alternative to local fiat currencies. Therefore, this section will provide comparisons only to other well known currency coins.
 
 (NOTE: for more details on the concepts in this section, see section 4 ArQmA Implementation and Specifications.)
 
@@ -529,15 +529,13 @@ Governing the block size is necessary, to keep the transaction processing speed 
 4.3.2 Block Time Interval and related difficulty adjustment
 -----------------------------------------------------------
 
-A single block of ArQmA transactions is added to the public blockchain once every 4 minutes, on average. This timing must be ensured by constantly adjusting the difficulty of the Proof Of Work calculation. Otherwise the addition of more miners to the network would result in calculating the correct POW faster than the desired 4 minutes.
+A single block of ArQmA transactions is added to the public blockchain once every 2 minutes, on average. This timing must be ensured by constantly adjusting the difficulty of the Proof Of Work calculation. Otherwise the addition of more miners to the network would result in calculating the correct POW faster than the desired 2 minutes.
 
 After a mining node assembles a single block of valid transactions, it races with other nodes to calculate the correct POW. The node which calculates the correct POW will broadcast its block to the other nodes it knows about, and they will also validate the entire block of transactions. Each node that accepts the block as valid will add the block to its copy of the public ArQmA blockchain, then broadcast the block to other nodes, and begin assembling a new block. This continues until all the network nodes add the block.
 
-The proposed block time will be 120 seconds in version 0.2. on the next fork.
-
 The main issue is getting the difficulty adjustment algorithm, currently version 2, to behave within a range of not over swinging to too low of a difficulty in intermittent spikes of the opposite adjustment. When the over swing occurs from a deliberate increase of hash rate with mining with Nicehash or a solo pool operator, then they time the window to cease hashing at peak difficulty to cause the drop to be below the lowest average difficulty in a window of N number of blocks. The rapid rise of hash rate instantly does not necessarily need to be a 51% hashrate attack, but commonly is used in tandem.
 
-Zawy12, a developer who has been optimizing the difficulty algorithm has been collecting real time data sets on the performance of Cryptonight coins. Currently ArQmA uses his LWMA version 2 and will likely implement version 4.
+Zawy12, a developer who has been optimizing the difficulty algorithm has been collecting real time data sets on the performance of Cryptonote coins. Currently ArQmA uses his LWMA version 2 and will likely implement version 4 in the future.
 
 4.3.3 Block Reward
 ------------------
@@ -550,9 +548,9 @@ ArQmA launches:
 
 -   June 14; 2018.
 
--   Block time = 4 minutes for blocks 2-65000(est) .
+-   Block time = 2 minutes for blocks 2-65000(est).
 
--   At V10 fork, the block time is 2 minutes. Estimated 12/14/2018.
+-   At V10 fork, the block time is 2 minutes reduced from 4 minutes.
 
 -   At V13 fork, premined coins burned.
 
@@ -575,11 +573,11 @@ Initial ARQ reward was 20.26 subtracted from the curve amount computed. Block 1 
 
 -   Block reward: ~20 smoothly varying
 
--   Block time: 120 seconds, going to 120 seconds at V10 Fork approx 12/14/2018.
+-   Block time: 120 seconds, going to 120 seconds at V10 Fork
 
 -   Difficulty: Re-targets at every block using LWMA2 and possibly another modification to v4.
 
--   Block confirmation: 18 blocks, upon release of V 0.2.0 this will be 10 blocks
+-   Block confirmation: 18 blocks
 
 -   Properly set 1MB Scratchpad to eliminate time-waste hashing by trying to divide into a 2MB
 -   Scratchpad like other projects had done.
@@ -590,9 +588,9 @@ Initial ARQ reward was 20.26 subtracted from the curve amount computed. Block 1 
 
 -   BulletProof RingCT levels from standard 7 to 41 possible.
 
--   LWMA Difficulty Algorithm securing network against 51% hash attacks, level 3 is coming.
+-   LWMA Difficulty Algorithm securing network against 51% hash attacks
 
--   Ticker: ARQ
+-   Ticker: $ARQ
 
 -   Emission rate planned on 30 years
 
@@ -600,7 +598,7 @@ Initial ARQ reward was 20.26 subtracted from the curve amount computed. Block 1 
 
 -   Ring CT minimum 11. Maximum 41.
 
--   Simple Ring CT Bulletproofs transaction recording for now and we will implement full -Bulletproofs later.
+-   Full Ring CT Bulletproof transaction
 
 -   ArQmA uses tx version 2 for transactions whereas ring CT 0 was tx version 1.
 
@@ -681,7 +679,7 @@ The ArQmA GUI wallet application for desktops and tablets can mine on a local se
 
 The GUI wallet is available on Windows, Linux, Mac OS desktops, and soon the iPhone. There is also a pool status monitor available for Android. All of these tools are available on the main ArQmA download section at: <https://github.com/arqma/arqma-electron-wallet/releases>
 
-There is a generic java based web miner application out there that is not sponsored, supported, or supervised by ArQmA that also mines other types of Cryptonight coins also. It is inefficient and may have security concerns of stealing hash rate or identity information. It is not advised by the founders or support to use it.
+There is a generic java based web miner application out there that is not sponsored, supported, or supervised by ArQmA that also mines other types of Cryptonote coins. It is inefficient and may have security concerns of stealing hash rate or identity information. It is not advised by the founders or support to use it.
 
 5.2.2 Mining Pools
 ------------------
@@ -731,7 +729,7 @@ The ArQmA payment gateway for sending payments under ten seconds is nearing comp
 
 A video demonstration here at: [ArQmA Payment Gateway](https://www.youtube.com/watch?v=rBPyQQFwt_w)
 
-5.6.1 Work In 2018-2014 Roadmap:
+5.6.1 Work In 2018-2024 Roadmap:
 --------------------------------
 
 Core Development:
