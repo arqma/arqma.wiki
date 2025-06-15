@@ -37,10 +37,10 @@ Options
 
 Example:
 
-./arqma-storage xxx.xxx.xxx.xxx 19996 --arqmad-rpc-port 19994
+./arqma-storage xxx.xxx.xxx.xxx 19999 --arqmad-rpc-port 19994
 
 Minimum arqma daemon
  
-./arqmad --rpc-bind-ip xxx.xxx.xxx.xxx --rpc-bind-port 19994 --p2p-bind-port 19993 --service-node --sn-ip xxx.xxx.xxx.xxx --ss-port 19996
+./arqmad --service-node --sn-ip xxx.xxx.xxx.xxx --ss-port 19999
 
 
