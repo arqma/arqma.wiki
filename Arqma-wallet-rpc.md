@@ -1,17 +1,21 @@
-```
-ArQmA 'Cipherstorm Vault' (v8.0.0-523013cb_Release)
+# ArQmA 'Cipherstorm Vault' (v8.0.0-523013cb_Release)
 
 This is the command line arqma wallet. It needs to connect to a arqma
 daemon to work correctly.
 
-Usage:
+## Usage:
+```
   arqma-wallet-rpc [--wallet-file=<file>|--generate-from-json=<file>|--wallet-dir=<directory>] [--rpc-bind-port=<port>]
+```
 
-General options:
+## General options:
+```
   --help                                Produce help message
   --version                             Output version information
+```
 
-Wallet options:
+## Wallet options
+```
   --daemon-address arg                  Use daemon instance at <host>:<port>
   --daemon-host arg                     Use daemon instance at host <arg>
                                         instead of localhost
