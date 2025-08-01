@@ -661,9 +661,7 @@ Twitter: <https://twitter.com/ArQmA_Network>
 5.1.2 Block Explorers
 ---------------------
 
-ArQmA block explorer: <https://blockexplorer.arqma.com/>
-
-ArQmA block explorer 2: <https://explorer.arqma.com/>
+ArQmA block explorer: <https://explorer.arqma.com/>
 
 5.2 Mining
 ----------
@@ -804,7 +802,7 @@ Quarter 4 2019
 
 To be determined by community and founders.
 
-Year 2024 Service Nodes ,dARQ Network
+Year 2025 Service Nodes ,dARQ Network
 
 
 5.7 Network design and redundancy.
@@ -823,7 +821,7 @@ There is a disaster recovery plan. The ArQmA community of four developers have a
 
 Initial commit of Monero import and modifications. Most of which were done at the same time of the first Green diamond, see red for subtraction of code. This is not just copying and pasting code. It was security mods, name changes, comments, commits of hooks for cross compiling.
 
-Commits to Project by line count up to [Arqma "Devil's Randomness" v0.6.1 Release](https://github.com/arqma/arqma/releases/tag/v0.6.1) Further coding and additions ongoing. Also pull requests and updates from Monero and other coins as judiciously evaluated and tested before merged. 
+Commits to Project by line count up to [Arqma "Devil's Randomness" v0.6.1 Release](https://github.com/arqma/arqma/releases/tag/v0.6.1) Further coding and additions ongoing. Also pull requests and updates from Monero and other coins as judiciously evaluated and tested before merged.
 
 Public release branch: [https://github.com/arqma/](https://github.com/arqma)
 
