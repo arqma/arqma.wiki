@@ -1,3 +1,11 @@
+Info
+---------
+
+Max connections from same IP to the node is max 1
+
+--max-connections-per-ip arg (=1)     Maximum number of connections allowed from the same IP address
+
+
 SN Daemon commands
 ---------
 
