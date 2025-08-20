@@ -1,4 +1,4 @@
-Info
+Info for version v8.1.0
 ---------
 
 Max connections from same IP to the node is max 1
