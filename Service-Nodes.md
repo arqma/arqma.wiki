@@ -1,5 +1,6 @@
 Info for version v8.1.0
 ---------
+Max nodes per 1 PUBLIC IP = 1
 
 Max connections from same IP to the node is max 1
 
@@ -57,17 +58,6 @@ sudo ufw allow 19993
 sudo ufw allow 19996
 
 Minimum communication ports also them need to respond for ping
-
-To start SECOND node on the same server you can use 
-
-./arqmad --p2p-bind-port 49993 --rpc-bind-port 49994 --zmq-rpc-bind-port 49995 --arqnet-port 49996 --data-dir /home/user/SN1 --service-node --ss-port 49997 --sn-ip public_IP
-
-and storage:
- 
-./arqma-storage public_ip 49997 --arqmad-rpc-port 49994
-
-Both storage and daemon need to communicate with each other, commands are longer because ports are used by first node as mentioned before
-19993 p2p 19994 rpc 19995 zmq 19996 SN
 
 You can check for details Wiki part related to Arqmad
 
