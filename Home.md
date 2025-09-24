@@ -691,7 +691,7 @@ Using probabilistic rotation , one could rotate through all the pools with minin
 5.3 Exchanges
 -------------
 
-Tradeogre : <https://tradeogre.com/>
+Cexswap.cc: <https://cexswap.cc/trade/ARQ-BTC>
 
 NonKYC: <https://nonkyc.io/market/ARQ_USDT>
 
