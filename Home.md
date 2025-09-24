@@ -691,7 +691,7 @@ Using probabilistic rotation , one could rotate through all the pools with minin
 5.3 Exchanges
 -------------
 
-Cexswap.cc: <https://cexswap.cc/trade/ARQ-BTC>
+Cexswap.cc: <https://cexswap.cc/trade/ARQ-BTC> <https://cexswap.cc/trade/ARQ-XMR>
 
 NonKYC: <https://nonkyc.io/market/ARQ_USDT>
 
